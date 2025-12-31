@@ -1,0 +1,18 @@
+{
+  "1453399724819349517": [
+    {
+      "id": "1767081033117",
+      "guildId": "1453399724819349517",
+      "name": "Test",
+      "game": "Test",
+      "maxPlayers": 10,
+      "prizePool": 1,
+      "status": "open",
+      "players": [],
+      "brackets": [],
+      "createdAt": "2025-12-30T07:50:33.117Z",
+      "startTime": null,
+      "endTime": null
+    }
+  ]
+}

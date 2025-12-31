@@ -1,0 +1,327 @@
+[
+  {
+    "guildId": "1427000998894764145",
+    "action": "lockdown_started",
+    "details": "Lockdown for 30 minutes",
+    "userId": "1178306799674327136",
+    "timestamp": "2025-12-29T16:03:18.984Z"
+  },
+  {
+    "guildId": "1427000998894764145",
+    "action": "channels_unlocked",
+    "details": "Unlocked 84 channels",
+    "userId": "1178306799674327136",
+    "timestamp": "2025-12-29T16:12:38.155Z"
+  },
+  {
+    "guildId": "1427000998894764145",
+    "action": "lockdown_started",
+    "details": "Lockdown for 30 minutes",
+    "userId": "1178306799674327136",
+    "timestamp": "2025-12-29T16:24:05.272Z"
+  },
+  {
+    "guildId": "1427000998894764145",
+    "action": "channels_unlocked",
+    "details": "Unlocked 84 channels",
+    "userId": "1178306799674327136",
+    "timestamp": "2025-12-29T16:24:45.073Z"
+  },
+  {
+    "guildId": "1453399724819349517",
+    "action": "channels_unlocked",
+    "details": "Unlocked 0 channels",
+    "userId": "1178306799674327136",
+    "timestamp": "2025-12-30T05:58:10.830Z"
+  },
+  {
+    "guildId": "1427000998894764145",
+    "action": "channel_lockdown_started",
+    "details": "Channel ・announcements locked indefinitely",
+    "userId": "1178306799674327136",
+    "timestamp": "2025-12-30T07:52:15.804Z"
+  },
+  {
+    "guildId": "1454415238349721834",
+    "action": "blacklist_word_added",
+    "details": {
+      "word": "nigga",
+      "moderatorId": "1178306799674327136"
+    },
+    "userId": "1178306799674327136",
+    "timestamp": "2025-12-30T08:03:14.090Z"
+  },
+  {
+    "guildId": "1454415238349721834",
+    "action": "blacklist_settings_updated",
+    "details": {
+      "settings": {
+        "blacklistEnabled": true,
+        "blacklistAutoDelete": true,
+        "blacklistWarnSeverity": "high"
+      },
+      "moderatorId": "1178306799674327136"
+    },
+    "userId": "1178306799674327136",
+    "timestamp": "2025-12-30T08:03:44.831Z"
+  },
+  {
+    "guildId": "1454415238349721834",
+    "action": "user_warned",
+    "details": {
+      "targetUserId": "1178306799674327136",
+      "moderatorId": null,
+      "reason": "Auto-moderation: Blacklisted word(s) detected - nigga",
+      "severity": "high",
+      "timestamp": "2025-12-30T08:03:48.323Z",
+      "silent": false,
+      "matchedWords": [
+        "nigga"
+      ],
+      "autoModeration": true
+    },
+    "timestamp": "2025-12-30T08:03:48.323Z"
+  },
+  {
+    "guildId": "1454415238349721834",
+    "action": "user_warned",
+    "details": {
+      "targetUserId": "1178306799674327136",
+      "moderatorId": null,
+      "reason": "Auto-moderation: Blacklisted word(s) detected - nigga",
+      "severity": "high",
+      "timestamp": "2025-12-30T08:03:51.591Z",
+      "silent": false,
+      "matchedWords": [
+        "nigga"
+      ],
+      "autoModeration": true
+    },
+    "timestamp": "2025-12-30T08:03:51.592Z"
+  },
+  {
+    "guildId": "1454415238349721834",
+    "action": "user_warned",
+    "details": {
+      "targetUserId": "1365057611967500450",
+      "moderatorId": null,
+      "reason": "Auto-moderation: Blacklisted word(s) detected - nigga",
+      "severity": "high",
+      "timestamp": "2025-12-30T08:04:07.274Z",
+      "silent": false,
+      "matchedWords": [
+        "nigga"
+      ],
+      "autoModeration": true
+    },
+    "timestamp": "2025-12-30T08:04:07.275Z"
+  },
+  {
+    "guildId": "1454415238349721834",
+    "action": "user_warned",
+    "details": {
+      "targetUserId": "801672980446183464",
+      "moderatorId": null,
+      "reason": "Auto-moderation: Blacklisted word(s) detected - nigga",
+      "severity": "high",
+      "timestamp": "2025-12-30T08:04:10.762Z",
+      "silent": false,
+      "matchedWords": [
+        "nigga"
+      ],
+      "autoModeration": true
+    },
+    "timestamp": "2025-12-30T08:04:10.763Z"
+  },
+  {
+    "guildId": "1454415238349721834",
+    "action": "blacklist_bypass_role_added",
+    "details": {
+      "roleId": "1454415613874278555",
+      "moderatorId": "1178306799674327136"
+    },
+    "userId": "1178306799674327136",
+    "timestamp": "2025-12-30T08:04:16.888Z"
+  },
+  {
+    "guildId": "1454415238349721834",
+    "action": "user_warned",
+    "details": {
+      "targetUserId": "1365057611967500450",
+      "moderatorId": null,
+      "reason": "Auto-moderation: Blacklisted word(s) detected - nigga",
+      "severity": "high",
+      "timestamp": "2025-12-30T08:04:27.351Z",
+      "silent": false,
+      "matchedWords": [
+        "nigga"
+      ],
+      "autoModeration": true
+    },
+    "timestamp": "2025-12-30T08:04:27.351Z"
+  },
+  {
+    "guildId": "1454415238349721834",
+    "action": "blacklist_word_added",
+    "details": {
+      "word": "nga",
+      "moderatorId": "801672980446183464"
+    },
+    "userId": "801672980446183464",
+    "timestamp": "2025-12-30T08:05:10.334Z"
+  },
+  {
+    "guildId": "1454415238349721834",
+    "action": "blacklist_word_added",
+    "details": {
+      "word": "nigger",
+      "moderatorId": "801672980446183464"
+    },
+    "userId": "801672980446183464",
+    "timestamp": "2025-12-30T08:05:24.103Z"
+  },
+  {
+    "guildId": "1454415238349721834",
+    "action": "user_warned",
+    "details": {
+      "targetUserId": "1365057611967500450",
+      "moderatorId": null,
+      "reason": "Auto-moderation: Blacklisted word(s) detected - nigga",
+      "severity": "high",
+      "timestamp": "2025-12-30T08:06:20.402Z",
+      "silent": false,
+      "matchedWords": [
+        "nigga"
+      ],
+      "autoModeration": true
+    },
+    "timestamp": "2025-12-30T08:06:20.402Z"
+  },
+  {
+    "guildId": "1454415238349721834",
+    "action": "blacklist_word_added",
+    "details": {
+      "word": "fuck",
+      "moderatorId": "1178306799674327136"
+    },
+    "userId": "1178306799674327136",
+    "timestamp": "2025-12-30T08:12:15.404Z"
+  },
+  {
+    "guildId": "1454415238349721834",
+    "action": "blacklist_word_added",
+    "details": {
+      "word": "bitch",
+      "moderatorId": "1178306799674327136"
+    },
+    "userId": "1178306799674327136",
+    "timestamp": "2025-12-30T08:12:27.267Z"
+  },
+  {
+    "guildId": "1427000998894764145",
+    "action": "blacklist_role_created",
+    "details": {
+      "roleId": "1455506771253923932",
+      "roleName": "Blacklisted",
+      "moderatorId": "1178306799674327136"
+    },
+    "userId": "1178306799674327136",
+    "timestamp": "2025-12-30T10:24:16.389Z"
+  },
+  {
+    "guildId": "1427000998894764145",
+    "action": "blacklist_role_configured",
+    "details": {
+      "roleId": "1455506771253923932",
+      "roleName": "Blacklisted",
+      "channelsConfigured": 102,
+      "channelsFailed": 0
+    },
+    "userId": "1178306799674327136",
+    "timestamp": "2025-12-30T10:24:36.962Z"
+  },
+  {
+    "guildId": "1453399724819349517",
+    "action": "blacklist_role_created",
+    "details": {
+      "roleId": "1455507357814489155",
+      "roleName": "Blacklisted",
+      "moderatorId": "1178306799674327136"
+    },
+    "userId": "1178306799674327136",
+    "timestamp": "2025-12-30T10:26:36.224Z"
+  },
+  {
+    "guildId": "1453399724819349517",
+    "action": "blacklist_role_configured",
+    "details": {
+      "roleId": "1455507357814489155",
+      "roleName": "Blacklisted",
+      "channelsConfigured": 4,
+      "channelsFailed": 0
+    },
+    "userId": "1178306799674327136",
+    "timestamp": "2025-12-30T10:26:37.498Z"
+  },
+  {
+    "guildId": "1453399724819349517",
+    "action": "user_blacklisted",
+    "details": {
+      "userId": "1178306799674327136",
+      "roleId": "1455507357814489155",
+      "moderatorId": "1178306799674327136"
+    },
+    "userId": "1178306799674327136",
+    "timestamp": "2025-12-30T10:28:52.471Z"
+  },
+  {
+    "guildId": "1427000998894764145",
+    "action": "user_blacklisted",
+    "details": {
+      "userId": "1115851642659667988",
+      "roleId": "1455506771253923932",
+      "moderatorId": "1178306799674327136"
+    },
+    "userId": "1178306799674327136",
+    "timestamp": "2025-12-30T10:29:27.703Z"
+  },
+  {
+    "guildId": "1427000998894764145",
+    "action": "user_unblacklisted",
+    "details": {
+      "userId": "1115851642659667988",
+      "roleId": "1455506771253923932",
+      "moderatorId": "1178306799674327136"
+    },
+    "userId": "1178306799674327136",
+    "timestamp": "2025-12-30T10:48:09.274Z"
+  },
+  {
+    "guildId": "1454415238349721834",
+    "action": "user_warned",
+    "details": {
+      "targetUserId": "801672980446183464",
+      "moderatorId": "1178306799674327136",
+      "reason": "Test",
+      "severity": "high",
+      "timestamp": "2025-12-31T04:39:05.382Z",
+      "silent": true
+    },
+    "userId": "1178306799674327136",
+    "timestamp": "2025-12-31T04:39:05.383Z"
+  },
+  {
+    "guildId": "1454415238349721834",
+    "action": "user_warned",
+    "details": {
+      "targetUserId": "1354753963852828703",
+      "type": "blacklist",
+      "reason": "Auto-moderation: Blacklisted word(s) detected - nigga",
+      "severity": "high",
+      "count": 1,
+      "timestamp": "2025-12-31T04:50:03.509Z"
+    },
+    "userId": null,
+    "timestamp": "2025-12-31T04:50:03.512Z"
+  }
+]
